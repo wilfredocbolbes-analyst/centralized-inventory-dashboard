@@ -1,0 +1,7 @@
+product_id,product_name,platform,current_stock,reorder_level
+A101,Wireless Mouse,Shopee,5,10
+A102,Mechanical Keyboard,Lazada,20,15
+A103,USB-C Cable,TikTok,3,10
+A104,Gaming Headset,Amazon,50,20
+A105,Phone Stand,Noon,8,12
+A106,Smart Watch,Shopify,2,10
